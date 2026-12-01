@@ -1417,8 +1417,8 @@
     "titleZhCN": null,
     "romaji": null,
     "bpm": {
-      "min": 32.13,
-      "max": 257
+      "min": 8.03,
+      "max": 273.15
     },
     "bpmShiver": 0,
     "version": [
@@ -1524,7 +1524,7 @@
         "level": 10,
         "isBranched": 0,
         "maxCombo": 1079,
-        "playTime": 153.267,
+        "playTime": 153.05,
         "balloon": [
           4,
           2
@@ -1573,18 +1573,18 @@
           0.214,
           0.331
         ],
-        "maxDensity": 7.04,
+        "maxDensity": 7.05,
         "daniUsed": 0,
         "dani": [],
         "images": [
-          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/Nivalis%2AAnima/::ref/Nivalis%EF%BC%8AAnima_2.png?rev=b0a2aa485e344a4daa6540abb404ea31&t=20260914144907"
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/Nivalis%2AAnima/::ref/Nivalis%EF%BC%8AAnima_3.png?rev=37b8a1e01224117cd1acb92f7ceef521&t=20260923082801"
         ]
       },
       "ura": {
         "level": 10,
         "isBranched": 0,
         "maxCombo": 1326,
-        "playTime": 153.295,
+        "playTime": 153.118,
         "balloon": [
           5
         ],
@@ -1596,7 +1596,7 @@
           0.331,
           0.331
         ],
-        "maxDensity": 8.65,
+        "maxDensity": 8.66,
         "daniUsed": 1,
         "dani": [
           {
@@ -1606,7 +1606,8 @@
           }
         ],
         "images": [
-          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/Nivalis%2AAnima%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/Nivalis%EF%BC%8AAnima%E8%A3%8F_3.png?rev=434f722b1cb1b175c78d9f52ea13e900&t=20260914183508"
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/Nivalis%2AAnima%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/Nivalis%EF%BC%8AAnima%E8%A3%8F_5.png?rev=3cadcd660e7d2aedc65389b6893f8ce8&t=20260923081909",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/Nivalis%2AAnima%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/Nivalis%EF%BC%8AAnima%E8%A3%8F_%E5%8A%A0%E9%80%9F%E5%9C%B0%E5%B8%AF_2.png?rev=698ad1499103260f871f257061cd07e3&t=20260923081912"
         ]
       }
     },
