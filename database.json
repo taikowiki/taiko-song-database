@@ -77355,6 +77355,147 @@
     "keybpm": null
   },
   {
+    "songNo": "temp_vt1b1x",
+    "order": 1502,
+    "title": "絶望へのトッカータ",
+    "titleKo": null,
+    "aliasKo": "절망으로의 토카타",
+    "titleEn": null,
+    "aliasEn": null,
+    "titleZhCN": null,
+    "romaji": null,
+    "bpm": {
+      "min": 140,
+      "max": 140
+    },
+    "bpmShiver": 0,
+    "version": [
+      "NAC",
+      "DF",
+      "NS2",
+      "V",
+      "PLUS",
+      "RC"
+    ],
+    "isAsiaBanned": 0,
+    "isKrBanned": 0,
+    "genre": [
+      "namco"
+    ],
+    "artists": [
+      "トリ音"
+    ],
+    "addedDate": 1436400000000,
+    "courses": {
+      "easy": {
+        "level": 4,
+        "isBranched": 0,
+        "maxCombo": 206,
+        "playTime": 132.903,
+        "balloon": [],
+        "rollTime": [
+          1.25,
+          1.25,
+          0.393,
+          1.25,
+          1.25,
+          1.679,
+          1.25,
+          1.25,
+          3.393
+        ],
+        "maxDensity": 1.55,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93/%E7%B5%B6%E6%9C%9B%E3%81%B8%E3%81%AE%E3%83%88%E3%83%83%E3%82%AB%E3%83%BC%E3%82%BF/::ref/tkatae.png?rev=7e7137acd6e22d13a1bc7d2921c9b069&t=20230222011346"
+        ]
+      },
+      "normal": {
+        "level": 6,
+        "isBranched": 0,
+        "maxCombo": 310,
+        "playTime": 134.783,
+        "balloon": [],
+        "rollTime": [
+          1.25,
+          0.607,
+          1.464,
+          2.964,
+          0.607,
+          0.607,
+          1.464,
+          1.464,
+          3.179,
+          1.679,
+          0.607,
+          1.464,
+          1.464,
+          3.393
+        ],
+        "maxDensity": 2.3,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%B5%E3%81%A4%E3%81%86/%E7%B5%B6%E6%9C%9B%E3%81%B8%E3%81%AE%E3%83%88%E3%83%83%E3%82%AB%E3%83%BC%E3%82%BF/::ref/tkatan.png?rev=244f11e5f9277a830bf411e20800aec3&t=20230222011408"
+        ]
+      },
+      "hard": {
+        "level": 7,
+        "isBranched": 0,
+        "maxCombo": 581,
+        "playTime": 138.333,
+        "balloon": [],
+        "rollTime": [
+          0.607,
+          0.393,
+          0.607,
+          0.607,
+          1.679,
+          0.607,
+          0.607,
+          0.607,
+          0.607,
+          0.607,
+          1.25
+        ],
+        "maxDensity": 4.2,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84/%E7%B5%B6%E6%9C%9B%E3%81%B8%E3%81%AE%E3%83%88%E3%83%83%E3%82%AB%E3%83%BC%E3%82%BF/::ref/mnkuma_h.png?rev=9f391b5b3b84aae93a4f3d58c7afd8a1&t=20230222011433"
+        ]
+      },
+      "oni": {
+        "level": 9,
+        "isBranched": 0,
+        "maxCombo": 881,
+        "playTime": 138.305,
+        "balloon": [],
+        "rollTime": [
+          1.679,
+          0.607,
+          0.607,
+          0.607,
+          0.607,
+          0.607,
+          1.464
+        ],
+        "maxDensity": 6.37,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E7%B5%B6%E6%9C%9B%E3%81%B8%E3%81%AE%E3%83%88%E3%83%83%E3%82%AB%E3%83%BC%E3%82%BF/::ref/%E3%81%B8%E3%81%AE%E3%83%88%E3%83%83%E3%82%AB%E3%83%BC.png?rev=d5ee973c4201c642ffe0854c88efe4bb&t=20230222011456"
+        ]
+      },
+      "ura": null
+    },
+    "isDeleted": 0,
+    "keybpm": [
+      140
+    ]
+  },
+  {
     "songNo": "NS2_0013",
     "order": 1269,
     "title": "Butter-Fly",
