@@ -136993,6 +136993,117 @@
     "keybpm": null
   },
   {
+    "songNo": "temp_neko2",
+    "order": 1503,
+    "title": "クレーンシティ",
+    "titleKo": null,
+    "aliasKo": null,
+    "titleEn": null,
+    "aliasEn": null,
+    "titleZhCN": null,
+    "romaji": null,
+    "bpm": {
+      "min": 148,
+      "max": 148
+    },
+    "bpmShiver": 0,
+    "version": [
+      "AC8",
+      "Wii5",
+      "PS2-6",
+      "PSPDX",
+      "PLUS",
+      "RC"
+    ],
+    "isAsiaBanned": 0,
+    "isKrBanned": 0,
+    "genre": [
+      "namco"
+    ],
+    "artists": [
+      "増渕裕二"
+    ],
+    "addedDate": 1134000000000,
+    "courses": {
+      "easy": {
+        "level": 5,
+        "isBranched": 0,
+        "maxCombo": 183,
+        "playTime": 123.649,
+        "balloon": [
+          16
+        ],
+        "rollTime": [
+          1.385,
+          1.182,
+          1.182
+        ],
+        "maxDensity": 1.48,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n.png?rev=e293fd8e03b6a54e6d1438ab8c260567&t=20230225192611"
+        ]
+      },
+      "normal": {
+        "level": 7,
+        "isBranched": 0,
+        "maxCombo": 303,
+        "playTime": 124.18,
+        "balloon": [],
+        "rollTime": [
+          0.98,
+          1.182
+        ],
+        "maxDensity": 2.44,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%B5%E3%81%A4%E3%81%86/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n.png?rev=fc4bd1e995f728f0b2944299045babb4&t=20230225192716"
+        ]
+      },
+      "hard": {
+        "level": 8,
+        "isBranched": 0,
+        "maxCombo": 519,
+        "playTime": 123.866,
+        "balloon": [
+          10
+        ],
+        "rollTime": [
+          1.385,
+          0.777
+        ],
+        "maxDensity": 4.19,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n_2.png?rev=a58007dd17f4d5c4085acc452c0b48fc&t=20261211224800"
+        ]
+      },
+      "oni": {
+        "level": 9,
+        "isBranched": 0,
+        "maxCombo": 594,
+        "playTime": 123.75,
+        "balloon": [],
+        "rollTime": [
+          1.284,
+          0.777
+        ],
+        "maxDensity": 4.8,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%86%E3%82%A3/::ref/n.png?rev=6fc1ef5647aa3fa68b114e6822fecd4e&t=20230225193011"
+        ]
+      },
+      "ura": null
+    },
+    "isDeleted": 0,
+    "keybpm": null
+  },
+  {
     "songNo": "98",
     "order": 590,
     "title": "おおブレネリ",
@@ -140634,6 +140745,146 @@
         "isBranched": 0
       },
       "ura": null
+    },
+    "isDeleted": 0,
+    "keybpm": null
+  },
+  {
+    "songNo": "temp_cna2",
+    "order": 1504,
+    "title": "MEKADON ～宇宙に消えたメカ太鼓～",
+    "titleKo": null,
+    "aliasKo": null,
+    "titleEn": null,
+    "aliasEn": null,
+    "titleZhCN": null,
+    "romaji": null,
+    "bpm": {
+      "min": 118,
+      "max": 118
+    },
+    "bpmShiver": 0,
+    "version": [
+      "PS2-3",
+      "RC"
+    ],
+    "isAsiaBanned": 0,
+    "isKrBanned": 0,
+    "genre": [
+      "namco"
+    ],
+    "artists": [
+      "椎名豪",
+      "みすみゆり",
+      "NATHAN INGRAM3",
+      "伊集加代",
+      "浜岡眞砂子",
+      "和田夏代子"
+    ],
+    "addedDate": 1067472000000,
+    "courses": {
+      "easy": {
+        "level": 2,
+        "isBranched": 0,
+        "maxCombo": 64,
+        "playTime": 73.563,
+        "balloon": [
+          18,
+          9,
+          10
+        ],
+        "rollTime": [
+          1.737,
+          1.488,
+          1.468
+        ],
+        "maxDensity": 0.87,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93/MEKADON%20%EF%BD%9E%E5%AE%87%E5%AE%99%E3%81%AB%E6%B6%88%E3%81%88%E3%81%9F%E3%83%A1%E3%82%AB%E5%A4%AA%E9%BC%93%EF%BD%9E/::ref/cna2b_e.png?rev=7cfa851934220c04f58b3bdc6bc4a8a0&t=20240229173346"
+        ]
+      },
+      "normal": {
+        "level": 4,
+        "isBranched": 0,
+        "maxCombo": 125,
+        "playTime": 73.099,
+        "balloon": [
+          21,
+          12,
+          13
+        ],
+        "rollTime": [
+          1.737,
+          1.488,
+          1.468
+        ],
+        "maxDensity": 1.71,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%B5%E3%81%A4%E3%81%86/MEKADON%20%EF%BD%9E%E5%AE%87%E5%AE%99%E3%81%AB%E6%B6%88%E3%81%88%E3%81%9F%E3%83%A1%E3%82%AB%E5%A4%AA%E9%BC%93%EF%BD%9E/::ref/cna2b_n.png?rev=334c26cf6baa4def861992f02231c971&t=20240229155241"
+        ]
+      },
+      "hard": {
+        "level": 5,
+        "isBranched": 0,
+        "maxCombo": 249,
+        "playTime": 81.639,
+        "balloon": [
+          32,
+          17,
+          18
+        ],
+        "rollTime": [
+          1.488,
+          0.713
+        ],
+        "maxDensity": 3.05,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84/MEKADON%20%EF%BD%9E%E5%AE%87%E5%AE%99%E3%81%AB%E6%B6%88%E3%81%88%E3%81%9F%E3%83%A1%E3%82%AB%E5%A4%AA%E9%BC%93%EF%BD%9E/::ref/cna2b_h.png?rev=94e31b7a0274ea2be121186be4f34866&t=20240229155222"
+        ]
+      },
+      "oni": {
+        "level": 8,
+        "isBranched": 0,
+        "maxCombo": 394,
+        "playTime": 83.475,
+        "balloon": [
+          20
+        ],
+        "rollTime": [
+          1.488
+        ],
+        "maxDensity": 4.72,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/MEKADON%20%EF%BD%9E%E5%AE%87%E5%AE%99%E3%81%AB%E6%B6%88%E3%81%88%E3%81%9F%E3%83%A1%E3%82%AB%E5%A4%AA%E9%BC%93%EF%BD%9E/::ref/cna2b_m.png?rev=051b3a771e6a5f547a120540e770d296&t=20240229154347"
+        ]
+      },
+      "ura": {
+        "level": 7,
+        "isBranched": 0,
+        "maxCombo": 255,
+        "playTime": 81.21,
+        "balloon": [],
+        "rollTime": [
+          0.72,
+          1.233,
+          0.72,
+          1.453
+        ],
+        "maxDensity": 3.14,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/MEKADON%20%EF%BD%9E%E5%AE%87%E5%AE%99%E3%81%AB%E6%B6%88%E3%81%88%E3%81%9F%E3%83%A1%E3%82%AB%E5%A4%AA%E9%BC%93%EF%BD%9E%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/cna2b_x.png?rev=f58af39647cd35e9d112834f2add8f06&t=20240229172037"
+        ]
+      }
     },
     "isDeleted": 0,
     "keybpm": null
