@@ -1,5 +1,94 @@
 [
   {
+    "songNo": "temp_kannabi",
+    "order": 1508,
+    "title": "KAИNABI",
+    "titleKo": null,
+    "aliasKo": "칸나비",
+    "titleEn": null,
+    "aliasEn": null,
+    "titleZhCN": null,
+    "romaji": null,
+    "bpm": {
+      "min": 120,
+      "max": 180
+    },
+    "bpmShiver": 0,
+    "version": [
+      "NAC"
+    ],
+    "isAsiaBanned": 0,
+    "isKrBanned": 0,
+    "genre": [
+      "namco"
+    ],
+    "artists": [
+      "Ashrount",
+      "polysha"
+    ],
+    "addedDate": 1797465600000,
+    "courses": {
+      "easy": {
+        "level": 4,
+        "isBranched": 0,
+        "maxCombo": 0,
+        "playTime": 0,
+        "balloon": [],
+        "rollTime": [],
+        "maxDensity": 0,
+        "daniUsed": 0,
+        "dani": [],
+        "images": []
+      },
+      "normal": {
+        "level": 5,
+        "isBranched": 0,
+        "maxCombo": 0,
+        "playTime": 0,
+        "balloon": [],
+        "rollTime": [],
+        "maxDensity": 0,
+        "daniUsed": 0,
+        "dani": [],
+        "images": []
+      },
+      "hard": {
+        "level": 7,
+        "isBranched": 0,
+        "maxCombo": 0,
+        "playTime": 0,
+        "balloon": [],
+        "rollTime": [],
+        "maxDensity": 0,
+        "daniUsed": 0,
+        "dani": [],
+        "images": []
+      },
+      "oni": {
+        "level": 10,
+        "isBranched": 0,
+        "maxCombo": 985,
+        "playTime": 141.117,
+        "balloon": [
+          5
+        ],
+        "rollTime": [
+          0.139,
+          0.722
+        ],
+        "maxDensity": 6.98,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/KA%D0%98NABI/::ref/KA%D0%98NABI_2.png?rev=19e77c477175679131b1602104a7d32c&t=20261217090441"
+        ]
+      },
+      "ura": null
+    },
+    "isDeleted": 0,
+    "keybpm": null
+  },
+  {
     "songNo": "1550",
     "order": 1505,
     "title": "One Shot",
@@ -107,7 +196,7 @@
     "songNo": "1548",
     "order": 1506,
     "title": "よ～い！スターと！トビダスクール",
-    "titleKo": null,
+    "titleKo": "Ready! Start! Tobida School",
     "aliasKo": null,
     "titleEn": null,
     "aliasEn": null,
@@ -195,7 +284,7 @@
     "songNo": "1549",
     "order": 1507,
     "title": "キュートなキューたい",
-    "titleKo": null,
+    "titleKo": "동글동글 동글이",
     "aliasKo": null,
     "titleEn": null,
     "aliasEn": null,
@@ -330,43 +419,57 @@
       "easy": {
         "level": 3,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
-        "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "maxCombo": 106,
+        "playTime": 91.379,
+        "balloon": [
+          13,
+          7
+        ],
+        "rollTime": [
+          2.81
+        ],
+        "maxDensity": 1.16,
         "daniUsed": 0,
         "dani": [],
         "images": [
-          ""
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93/%E7%97%85%E5%90%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%81%8F%E3%82%8C/::ref/%E7%97%85%E5%90%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%81%8F%E3%82%8C_e_2.png?rev=06811c424a0b26a0afa597fdadab1d8a&t=20261214154946"
         ]
       },
       "normal": {
         "level": 4,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
-        "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "maxCombo": 185,
+        "playTime": 91.584,
+        "balloon": [
+          16,
+          7
+        ],
+        "rollTime": [
+          3.248
+        ],
+        "maxDensity": 2.02,
         "daniUsed": 0,
         "dani": [],
         "images": [
-          ""
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%B5%E3%81%A4%E3%81%86/%E7%97%85%E5%90%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%81%8F%E3%82%8C/::ref/%E7%97%85%E5%90%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%81%8F%E3%82%8C_n_2.png?rev=273e87d5843f4bf2606d6a8d4bdac766&t=20261214154952"
         ]
       },
       "hard": {
         "level": 6,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
-        "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "maxCombo": 289,
+        "playTime": 91.167,
+        "balloon": [
+          10
+        ],
+        "rollTime": [
+          1.496
+        ],
+        "maxDensity": 3.17,
         "daniUsed": 0,
         "dani": [],
         "images": [
-          ""
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84/%E7%97%85%E5%90%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%81%8F%E3%82%8C/::ref/%E7%97%85%E5%90%8D%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6%E3%81%8F%E3%82%8C_h.png?rev=0aaa15484582d21544b4499a21256c2d&t=20261211191514"
         ]
       },
       "oni": {
@@ -423,38 +526,63 @@
       "easy": {
         "level": 3,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
+        "maxCombo": 130,
+        "playTime": 116.071,
         "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "rollTime": [
+          2.052,
+          0.838,
+          0.665,
+          0.838,
+          1.012,
+          2.052
+        ],
+        "maxDensity": 1.12,
         "daniUsed": 0,
         "dani": [],
-        "images": []
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93/%E6%AE%8B%E9%AB%98%E3%82%BC%E3%83%AD/::ref/%E6%AE%8B%E9%AB%98%E3%82%BC%E3%83%AD_e.png?rev=115b23f95d6be42a194b0ad6ea7e797d&t=20261211200634"
+        ]
       },
       "normal": {
         "level": 5,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
+        "maxCombo": 253,
+        "playTime": 116.055,
         "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "rollTime": [
+          0.405,
+          2.052,
+          1.012,
+          0.665,
+          0.838,
+          1.012,
+          2.052
+        ],
+        "maxDensity": 2.18,
         "daniUsed": 0,
         "dani": [],
-        "images": []
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%B5%E3%81%A4%E3%81%86/%E6%AE%8B%E9%AB%98%E3%82%BC%E3%83%AD/::ref/%E6%AE%8B%E9%AB%98%E3%82%BC%E3%83%AD_n.png?rev=61c9deb1c09e8b65517cdb7875daec44&t=20261211200642"
+        ]
       },
       "hard": {
         "level": 6,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
+        "maxCombo": 470,
+        "playTime": 115.764,
         "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "rollTime": [
+          0.491,
+          0.665,
+          0.838
+        ],
+        "maxDensity": 4.06,
         "daniUsed": 0,
         "dani": [],
-        "images": []
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84/%E6%AE%8B%E9%AB%98%E3%82%BC%E3%83%AD/::ref/%E6%AE%8B%E9%AB%98%E3%82%BC%E3%83%AD_h.png?rev=c844467061125f1570d7ad4c6e2efb49&t=20261211200655"
+        ]
       },
       "oni": {
         "level": 8,
@@ -901,38 +1029,63 @@
       "easy": {
         "level": 3,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
-        "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "maxCombo": 128,
+        "playTime": 136.17,
+        "balloon": [
+          20
+        ],
+        "rollTime": [
+          1.133,
+          1.133,
+          1.133,
+          0.898,
+          2.539,
+          2.539
+        ],
+        "maxDensity": 0.94,
         "daniUsed": 0,
         "dani": [],
-        "images": []
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%84%E3%81%A3%E3%81%A6%E3%82%8B%EF%BC%9F%E7%AC%91/::ref/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%84%E3%81%A3%E3%81%A6%E3%82%8B%EF%BC%9F%E7%AC%91_e.png?rev=0942bd7feff4f28e6b59a21b6c9c7838&t=20261112183906"
+        ]
       },
       "normal": {
         "level": 4,
         "isBranched": 0,
-        "maxCombo": 0,
-        "playTime": 0,
-        "balloon": [],
-        "rollTime": [],
-        "maxDensity": 0,
+        "maxCombo": 236,
+        "playTime": 135.632,
+        "balloon": [
+          27
+        ],
+        "rollTime": [
+          2.539,
+          2.539
+        ],
+        "maxDensity": 1.74,
         "daniUsed": 0,
         "dani": [],
-        "images": []
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%B5%E3%81%A4%E3%81%86/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%84%E3%81%A3%E3%81%A6%E3%82%8B%EF%BC%9F%E7%AC%91/::ref/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%84%E3%81%A3%E3%81%A6%E3%82%8B%EF%BC%9F%E7%AC%91_n.png?rev=282d8d4a1d9ce53f7ea0edfb06b3eb73&t=20261112183915"
+        ]
       },
       "hard": {
         "level": 6,
         "isBranched": 0,
-        "maxCombo": 0,
+        "maxCombo": 447,
         "playTime": 0,
-        "balloon": [],
-        "rollTime": [],
+        "balloon": [
+          4
+        ],
+        "rollTime": [
+          0.781,
+          0.898
+        ],
         "maxDensity": 0,
         "daniUsed": 0,
         "dani": [],
-        "images": []
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%82%80%E3%81%9A%E3%81%8B%E3%81%97%E3%81%84/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%84%E3%81%A3%E3%81%A6%E3%82%8B%EF%BC%9F%E7%AC%91/::ref/%E3%83%99%E3%83%BC%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%B3%E3%82%84%E3%81%A3%E3%81%A6%E3%82%8B%EF%BC%9F%E7%AC%91_h.png?rev=64594e2aaac4512e7460b13060ea2d4a&t=20261112183925"
+        ]
       },
       "oni": {
         "level": 9,
@@ -5421,6 +5574,7 @@
     },
     "bpmShiver": 0,
     "version": [
+      "NAC",
       "DF",
       "NS2"
     ],
@@ -137308,6 +137462,7 @@
     },
     "bpmShiver": 0,
     "version": [
+      "NAC",
       "AC8",
       "Wii5",
       "PS2-6",
@@ -137382,7 +137537,7 @@
         ]
       },
       "oni": {
-        "level": 9,
+        "level": 8,
         "isBranched": 0,
         "maxCombo": 594,
         "playTime": 123.75,
@@ -141065,6 +141220,7 @@
     },
     "bpmShiver": 0,
     "version": [
+      "NAC",
       "PS2-3",
       "RC"
     ],
