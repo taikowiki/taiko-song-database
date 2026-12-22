@@ -1,6 +1,6 @@
 [
   {
-    "songNo": "temp_kannabi",
+    "songNo": "1554",
     "order": 1508,
     "title": "KAИNABI",
     "titleKo": null,
@@ -137450,8 +137450,8 @@
     "songNo": "temp_neko2",
     "order": 1503,
     "title": "クレーンシティ",
-    "titleKo": null,
-    "aliasKo": null,
+    "titleKo": "Crane City",
+    "aliasKo": "크레인 시티",
     "titleEn": null,
     "aliasEn": null,
     "titleZhCN": null,
@@ -141208,7 +141208,7 @@
     "songNo": "temp_cna2",
     "order": 1504,
     "title": "MEKADON ～宇宙に消えたメカ太鼓～",
-    "titleKo": null,
+    "titleKo": "MEKADON ~우주로 사라진 메카 태고~",
     "aliasKo": null,
     "titleEn": null,
     "aliasEn": null,
