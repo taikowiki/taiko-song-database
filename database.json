@@ -1,5 +1,105 @@
 [
   {
+    "songNo": "1555",
+    "order": 1511,
+    "title": "シープ・ラプラスの悪魔",
+    "titleKo": "Sheep 라플라스의 악마",
+    "aliasKo": null,
+    "titleEn": null,
+    "aliasEn": null,
+    "titleZhCN": null,
+    "romaji": null,
+    "bpm": {
+      "min": 11.25,
+      "max": 205
+    },
+    "bpmShiver": 0,
+    "version": [
+      "NAC"
+    ],
+    "isAsiaBanned": 0,
+    "isKrBanned": 0,
+    "genre": [
+      "namco"
+    ],
+    "artists": [
+      "トリ音",
+      "YK-3"
+    ],
+    "addedDate": 1798761600000,
+    "courses": {
+      "easy": {
+        "level": 5,
+        "isBranched": 0,
+        "maxCombo": 0,
+        "playTime": 0,
+        "balloon": [],
+        "rollTime": [],
+        "maxDensity": 0,
+        "daniUsed": 0,
+        "dani": [],
+        "images": []
+      },
+      "normal": {
+        "level": 7,
+        "isBranched": 0,
+        "maxCombo": 0,
+        "playTime": 0,
+        "balloon": [],
+        "rollTime": [],
+        "maxDensity": 0,
+        "daniUsed": 0,
+        "dani": [],
+        "images": []
+      },
+      "hard": {
+        "level": 7,
+        "isBranched": 0,
+        "maxCombo": 0,
+        "playTime": 0,
+        "balloon": [],
+        "rollTime": [],
+        "maxDensity": 0,
+        "daniUsed": 0,
+        "dani": [],
+        "images": []
+      },
+      "oni": {
+        "level": 10,
+        "isBranched": 0,
+        "maxCombo": 724,
+        "playTime": 113.836,
+        "balloon": [
+          2,
+          724
+        ],
+        "rollTime": [
+          0.763,
+          0.725,
+          0.111,
+          0.111,
+          0.111,
+          0.111,
+          0.111,
+          0.111,
+          0.111,
+          0.056
+        ],
+        "maxDensity": 6.36,
+        "daniUsed": 0,
+        "dani": [],
+        "images": [
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%B7%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9%E3%81%AE%E6%82%AA%E9%AD%94/::ref/%E3%82%B7%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9%E3%81%AE%E6%82%AA%E9%AD%94.png?rev=6cb8d35d6f04842936f990e7be80375e&t=20270101090202",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%B7%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9%E3%81%AE%E6%82%AA%E9%AD%94/::ref/%E3%82%B7%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9%E3%81%AE%E6%82%AA%E9%AD%94_1.png.webp?rev=1ccb5c4a7d8baa2f04715e37d3606b83&t=20270101160355",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%B7%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9%E3%81%AE%E6%82%AA%E9%AD%94/::ref/%E3%82%B7%E3%83%BC%E3%83%97%E3%83%BB%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9%E3%81%AE%E6%82%AA%E9%AD%94_2.png?rev=5c7285c6a6ff27ece793a5b86a2c5a45&t=20270101160503"
+        ]
+      },
+      "ura": null
+    },
+    "isDeleted": 0,
+    "keybpm": null
+  },
+  {
     "songNo": "1501",
     "order": 1509,
     "title": "技神闇鬼",
@@ -49539,10 +49639,25 @@
         "level": 4,
         "playTime": 135,
         "balloon": [
-          67
+          18,
+          25,
+          24
         ],
         "rollTime": [
-          23.34
+          2.746,
+          0.845,
+          0.845,
+          2.113,
+          0.845,
+          1.69,
+          1.901,
+          2.958,
+          1.056,
+          1.479,
+          1.268,
+          0.845,
+          2.958,
+          2.113
         ],
         "maxCombo": 147,
         "maxDensity": 1.09,
@@ -49557,10 +49672,23 @@
         "level": 6,
         "playTime": 135,
         "balloon": [
-          82
+          23,
+          30,
+          29
         ],
         "rollTime": [
-          18.69
+          2.958,
+          0.845,
+          0.845,
+          0.845,
+          0.845,
+          2.958,
+          0.845,
+          1.268,
+          1.268,
+          1.056,
+          3.063,
+          2.113
         ],
         "maxCombo": 250,
         "maxDensity": 1.85,
@@ -49575,10 +49703,23 @@
         "level": 7,
         "playTime": 135,
         "balloon": [
-          94
+          35,
+          4,
+          44,
+          11
         ],
         "rollTime": [
-          12.71
+          0.845,
+          0.845,
+          0.845,
+          0.845,
+          2.324,
+          1.69,
+          2.43,
+          1.056,
+          1.056,
+          1.268,
+          1.162
         ],
         "maxCombo": 433,
         "maxDensity": 3.21,
@@ -49593,10 +49734,17 @@
         "level": 9,
         "playTime": 135,
         "balloon": [
-          71
+          5,
+          53,
+          13
         ],
         "rollTime": [
-          6.44
+          0.827,
+          0.933,
+          0.827,
+          0.933,
+          2.306,
+          0.616
         ],
         "maxCombo": 671,
         "maxDensity": 4.97,
@@ -49608,8 +49756,8 @@
           }
         ],
         "images": [
-          "https://file.taiko.wiki/img/3607f199-be3e-41db-84ad-badbae9e2f06",
-          "https://file.taiko.wiki/img/2f7f9abf-0fd0-42ff-8a2d-b3dafb6e77a0"
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E8%9E%BA%E6%97%8B%E5%91%A8%E5%9B%9E%E8%BB%8C%E9%81%93/::ref/rasens_m.png?rev=da8546da75b5660f97a86fa087e166e9&t=20230227221433",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E8%9E%BA%E6%97%8B%E5%91%A8%E5%9B%9E%E8%BB%8C%E9%81%93/::ref/%E8%9E%BA%E6%97%8B%E8%A1%A8%E5%8D%8A_3.png?rev=d8ba027ba1ab9ed828009347dc2b3bef&t=20230227221436"
         ],
         "daniUsed": 1,
         "isBranched": 0
@@ -49630,7 +49778,8 @@
           }
         ],
         "images": [
-          "https://file.taiko.wiki/img/945e9541-bc93-453f-8ea3-06122235f32a"
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E8%9E%BA%E6%97%8B%E5%91%A8%E5%9B%9E%E8%BB%8C%E9%81%93%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/%E8%9E%BA%E6%97%8B%E8%A3%8F_resized.png?rev=f83b7284e5938137035e9ba0622086fd&t=20230302100009",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E8%9E%BA%E6%97%8B%E5%91%A8%E5%9B%9E%E8%BB%8C%E9%81%93%28%E8%A3%8F%E8%AD%9C%E9%9D%A2%29/::ref/%E8%9E%BA%E6%97%8B%E8%A3%8F%E5%8D%8A.png?rev=c4922fdeb3379ec83a05db7f7196cb9b&t=20230227221503"
         ],
         "daniUsed": 1,
         "isBranched": 0
@@ -186205,7 +186354,12 @@
         "maxDensity": 4.4,
         "dani": [],
         "images": [
-          "https://file.taiko.wiki/img/00b32953-fe3c-49be-9b27-6834a19ea8fd"
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%82%E3%81%BA%E3%82%82%E3%81%BA/::ref/mope_m.png?rev=46c4bae9292f7d2c8db504da1a0b0c77&t=20230220164058",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%82%E3%81%BA%E3%82%82%E3%81%BA/::ref/mope_m_19-27_4x.png?rev=27238ec3dba378554a7eef8ceaa0c893&t=20230220164108",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%82%E3%81%BA%E3%82%82%E3%81%BA/::ref/mope_m_88-157_8x.png?rev=e5ef9063ccf896d5a9bc3b4acd2429c2&t=20230220164132",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%82%E3%81%BA%E3%82%82%E3%81%BA/::ref/mope_m_225-233_4x.png?rev=88e6823eab55e8819e70ccf7b7c2ff6b&t=20230220164142",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%82%E3%81%BA%E3%82%82%E3%81%BA/::ref/mope-%203B.png?rev=512ffa71d7ae4e0be877262141f9da43&t=20230220164152",
+          "https://cdn.wikiwiki.jp/to/w/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%81%8A%E3%81%AB/%E3%82%82%E3%81%BA%E3%82%82%E3%81%BA/::ref/%E3%81%86%E3%82%93%E3%82%85%E9%83%A8%E5%88%86%E9%9B%86%E5%90%88%EF%BC%88%E3%81%B0%E3%81%84%E3%81%9D%E3%81%8F%EF%BC%89_2.png?rev=f44445a7497b2bfa56d78f299d859868&t=20240826022955"
         ],
         "daniUsed": 0,
         "isBranched": 0
